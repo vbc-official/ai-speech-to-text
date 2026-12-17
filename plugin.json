@@ -1,0 +1,18 @@
+{
+  "name": "ai-speech-to-text",
+  "displayName": "AI Speech to Text - Clean, diarize, punctuate, and structure raw ASR audio transcripts with domain terminology | Chuẩn hóa văn bản gỡ băng âm thanh, phân tách người nói và hiệu đính thuật ngữ chuyên ngành",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-speech-to-text",
+  "homepage": "https://github.com/vbc-official/ai-speech-to-text",
+  "description": "Clean, diarize, punctuate, and structure raw ASR audio transcripts with domain terminology. Chuẩn hóa văn bản gỡ băng âm thanh, phân tách người nói và hiệu đính thuật ngữ chuyên ngành. Target: Journalists, Teams, Researchers / Biên tập viên, Nhóm dự án.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Cleaning up raw Whisper/ASR text dumps that lack paragraph breaks, punctuation, or speaker labels",
+    "Fixing homophone errors, misheard technical jargon, or mixed English-Vietnamese code-switching mistakes",
+    "Converting raw interview, podcast, or meeting transcripts into structured clean-read or verbatim records"
+  ]
+}
