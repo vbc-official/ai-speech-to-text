@@ -1,7 +1,7 @@
 ---
 name: ai-speech-to-text
 description: >-
-  Use when applying AI Speech to Text: Clean, diarize, punctuate, and structure raw ASR audio transcripts with domain terminology. Chuẩn hóa văn bản gỡ băng âm thanh, phân tách người nói và hiệu đính thuật ngữ chuyên ngành.
+  Use when you need to clean, diarize, punctuate, and structure raw ASR audio transcripts with domain terminology | Kích hoạt khi cần chuẩn hóa văn bản gỡ băng âm thanh, phân tách người nói và hiệu đính thuật ngữ chuyên ngành.
 ---
 
 # AI Speech to Text
