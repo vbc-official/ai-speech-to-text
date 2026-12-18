@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-speech-to-text",
-  "homepage": "https://github.com/vbc-official/ai-speech-to-text",
+  "homepage": "https://github.com/vbc-official",
   "description": "Clean, diarize, punctuate, and structure raw ASR audio transcripts with domain terminology. Chuẩn hóa văn bản gỡ băng âm thanh, phân tách người nói và hiệu đính thuật ngữ chuyên ngành. Target: Journalists, Teams, Researchers / Biên tập viên, Nhóm dự án.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [

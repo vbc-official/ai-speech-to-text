@@ -1,14 +1,7 @@
 ---
 name: ai-speech-to-text
-description: Clean, diarize, punctuate, and structure raw ASR audio transcripts with domain terminology. Chuẩn hóa văn bản gỡ băng âm thanh, phân tách người nói và hiệu đính thuật ngữ chuyên ngành.
-metadata:
-  title: "AI Speech to Text"
-  group: "Global Bilingual"
-  target_users: "Journalists, Teams, Researchers / Biên tập viên, Nhóm dự án"
-  menu_categories:
-    - "Video & Audio"
-    - "Documents"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Speech to Text: Clean, diarize, punctuate, and structure raw ASR audio transcripts with domain terminology. Chuẩn hóa văn bản gỡ băng âm thanh, phân tách người nói và hiệu đính thuật ngữ chuyên ngành.
 ---
 
 # AI Speech to Text
